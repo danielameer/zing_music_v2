@@ -1,0 +1,42 @@
+# Flutter generated files
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android generated files
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS generated files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# macOS generated files
+.DS_Store
+
+# Windows temporary files
+Thumbs.db
+
+# Private credentials and signing keys
+.env
+.env.*
+key.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.provisionprofile
